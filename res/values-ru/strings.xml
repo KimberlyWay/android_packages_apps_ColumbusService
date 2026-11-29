@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  PixelOS alioth local translation (RU).
+
+  Upstream ships no values-ru variant of this file in any language. This is a local
+  stopgap; drop it once upstream/crowdin ships an official RU translation for the
+  same string names.
+
+  SPDX-FileCopyrightText: The Proton AOSP Project
+  SPDX-FileCopyrightText: TheParasiteProject
+  SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name">Служба Quick Tap</string>
+
+    <!-- Quick settings tile label -->
+    <string name="quick_settings_label">Quick Tap</string>
+
+    <!-- Entry points in Settings -->
+    <string name="settings_entry_title">Quick Tap для запуска действий</string>
+    <string name="settings_entry_summary_on">Вкл / <xliff:g id="action" example="Take screenshot">%1$s</xliff:g></string>
+    <string name="settings_entry_summary_off">Выкл</string>
+    <string name="settings_search_keywords">Quick Tap, двойное касание, касание, жест, ассистент, помощник</string>
+
+    <!-- Items in Quick Tap gesture settings -->
+    <string name="setting_enabled_title">Использовать Quick Tap</string>
+    <string name="setting_footer_content">Чтобы выполнить действие, дважды коснитесь задней панели телефона рядом с центром</string>
+    <string name="setting_sensitivity_title">Чувствительность</string>
+    <string name="setting_sensitivity_light">Лёгкое касание</string>
+    <string name="setting_sensitivity_heavy">Сильное касание</string>
+    <string name="setting_haptic_intensity_title">Интенсивность отклика</string>
+    <string name="setting_haptic_intensity_light">Слабая</string>
+    <string name="setting_haptic_intensity_strong">Сильная</string>
+    <string name="setting_screen_off_title">Разрешить при выключенном экране</string>
+    <string name="setting_screen_off_summary">Может увеличить количество ложных срабатываний</string>
+    <string name="setting_screen_off_blocked_summary">Заблокировано текущим действием</string>
+    <string name="setting_action_title" product="default">Дважды коснитесь задней панели телефона, чтобы</string>
+    <string name="setting_action_title" product="device">Дважды коснитесь задней панели устройства, чтобы</string>
+    <string name="setting_action_title" product="tablet">Дважды коснитесь задней панели планшета, чтобы</string>
+    <string name="launch_settings_activity_title">Настройки Quick Tap</string>
+    <string name="setting_app_selection_help_text" product="default">Выберите приложение, которое будет открываться при двойном касании задней панели телефона. Если вы удалите приложение, Quick Tap отключится, пока вы не выберете другое.</string>
+    <string name="setting_app_selection_help_text" product="device">Выберите приложение, которое будет открываться при двойном касании задней панели устройства. Если вы удалите приложение, Quick Tap отключится, пока вы не выберете другое.</string>
+    <string name="setting_app_selection_help_text" product="tablet">Выберите приложение, которое будет открываться при двойном касании задней панели планшета. Если вы удалите приложение, Quick Tap отключится, пока вы не выберете другое.</string>
+    <string name="setting_app_selection_help_text_disabled">Чтобы использовать эту функцию, сначала включите Quick Tap.</string>
+    <string name="setting_app_shortcut_selection_help_text">Выберите, что произойдёт при использовании Quick Tap. Это можно изменить позже в настройках.</string>
+    <string name="setting_app_shortcut_selection_help_text_disabled">@string/setting_app_selection_help_text_disabled</string>
+    <string name="radio_button_extra_widget_a11y_label">Настройки <xliff:g id="action">%1$s</xliff:g></string>
+    <string name="setting_action_launch_summary_no_selection">Приложение не выбрано</string>
+    <string name="setting_action_launch_summary_not_installed">Приложение не установлено</string>
+
+    <!-- Actions -->
+    <string name="action_screenshot_name">Сделать скриншот</string>
+    <string name="action_assistant_name">Открыть цифрового ассистента</string>
+    <string name="action_media_name">Воспроизвести или приостановить медиа</string>
+    <string name="action_overview_name">Показать последние приложения</string>
+    <string name="action_notifications_name">Показать уведомления</string>
+    <string name="action_flashlight_name">Включить/выключить фонарик</string>
+    <string name="action_launch_name">Открыть приложение</string>
+
+    <!-- Toast -->
+    <string name="gesture_detected">Quick Tap обнаружен!</string>
+
+</resources>
